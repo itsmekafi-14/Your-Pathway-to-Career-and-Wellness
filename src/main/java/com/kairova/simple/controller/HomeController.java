@@ -120,6 +120,7 @@ public class HomeController {
 
         model.addAttribute("advice", advice);
         return "results";
+
     }
 
 }
