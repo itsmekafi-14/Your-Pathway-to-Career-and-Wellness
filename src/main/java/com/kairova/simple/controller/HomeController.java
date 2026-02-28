@@ -62,6 +62,7 @@ public class HomeController {
         model.addAttribute("careerAdvice", advice != null ? advice : new CareerAdvice());
         model.addAttribute("interests", careerAdviceMap.keySet());
         return "career";
+
     }
     
     @PostMapping("/collaborate")
